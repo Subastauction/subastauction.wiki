@@ -29,3 +29,7 @@ Solucionamos los problemas referentes a venta de objetos en subastas, sean de co
 ### Diagrama Entidad-Relación
 
 ![Diagrama Entidad-Relacion](https://github.com/Subastauction/subastauction/blob/main/desing/img/entidad-relacion.PNG)
+
+### Diagrama Componentes
+
+![Componentes](https://github.com/Subastauction/subastauction/blob/main/desing/img/componentes.PNG)
