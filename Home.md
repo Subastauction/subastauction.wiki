@@ -33,21 +33,27 @@ condiciones y comportamiento normal
 ## Almacenamiento.
 
 1 año se guardara la subasta
+
 50k subastas al mes
+
 600 k subastas guardadas al año
 
 cada subasta pesa minimo 14 Mb
+
 capacidad de la base de datos minimo 8.4 TB
 
 ## Ancho de Banda.
 
 0.019 * 14 : 0.266 Mb/s
+
 2.85 * 14 : 39.9 Mb/s
 
 ## Memoria.
 
 ley
+
 subastas / ofertas
+
     20   /    80
 
 2.85 * 3600 * 24 * 1 = 246.240
