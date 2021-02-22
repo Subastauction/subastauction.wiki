@@ -20,7 +20,7 @@ Solucionamos los problemas referentes a venta de objetos en subastas, sean de co
 
 ### MockUps
 
-[![](https://mockingbot.com/images/logo-full.png)](https://trello.com/b/1cNrH5qv/subastauction)
+[![](https://mockingbot.com/images/logo-full.png)](https://mockingbot.com/app/oe3aqszkwakl8uvtkgbvcrzrhpx0q)
 
 ### Diagrama de Casos de Uso
 
