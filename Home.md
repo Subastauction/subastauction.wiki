@@ -17,3 +17,11 @@ Solucionamos los problemas referentes a venta de objetos en subastas, sean de co
 ### Historias de Usuario
 
 [![](https://upload.wikimedia.org/wikipedia/commons/7/7a/Trello-logo-blue.svg)](https://trello.com/b/1cNrH5qv/subastauction)
+
+### MockUps
+
+[![](https://mockingbot.com/images/logo-full.png)](https://trello.com/b/1cNrH5qv/subastauction)
+
+### Diagrama Entidad-Relacion
+
+### Diagrama de Casos de Uso
