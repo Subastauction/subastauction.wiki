@@ -19,11 +19,13 @@ Solucionamos los problemas referentes a venta de objetos en subastas, sean de co
 ## Hipotesis.
 
 Subasta : ofertas
+
    1    :   150
 
 ## Trafico.
 
 50 k subastas al mes > 0.019 subastas/segundo
+
 7.5 m ofertas al mes > 2.85 ofertas/segundo
 
 condiciones y comportamiento normal 
