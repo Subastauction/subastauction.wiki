@@ -22,6 +22,10 @@ Solucionamos los problemas referentes a venta de objetos en subastas, sean de co
 
 [![](https://mockingbot.com/images/logo-full.png)](https://trello.com/b/1cNrH5qv/subastauction)
 
-### Diagrama Entidad-Relacion
-
 ### Diagrama de Casos de Uso
+
+![Diagrama Casos de Uso](https://github.com/Subastauction/subastauction/blob/main/desing/img/casosdeuso.PNG)
+
+### Diagrama Entidad-Relación
+
+![Diagrama Entidad-Relacion](https://github.com/Subastauction/subastauction/blob/main/desing/img/entidad-relacion.PNG)
