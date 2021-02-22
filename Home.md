@@ -14,21 +14,21 @@ Subastauction es una pagina web dedicada al comercio mediante subastas totalment
 
 Solucionamos los problemas referentes a venta de objetos en subastas, sean de colección o no esto nos permite llevar los artículos de nuestros clientes de diferentes lugares a una plataforma mas cómoda y optima para su venta.
 
-###ESTIMACIONES DE CARGA
+### ESTIMACIONES DE CARGA
 
-##Hipotesis.
+## Hipotesis.
 
 Subasta : ofertas
    1    :   150
 
-##Trafico.
+## Trafico.
 
 50 k subastas al mes > 0.019 subastas/segundo
 7.5 m ofertas al mes > 2.85 ofertas/segundo
 
 condiciones y comportamiento normal 
 
-##Almacenamiento.
+## Almacenamiento.
 
 1 año se guardara la subasta
 50k subastas al mes
@@ -37,12 +37,12 @@ condiciones y comportamiento normal
 cada subasta pesa minimo 14 Mb
 capacidad de la base de datos minimo 8.4 TB
 
-##Ancho de Banda.
+## Ancho de Banda.
 
 0.019 * 14 : 0.266 Mb/s
 2.85 * 14 : 39.9 Mb/s
 
-##Memoria.
+## Memoria.
 
 ley
 subastas / ofertas
